@@ -19,15 +19,15 @@
     },
     "autoload": {
         "psr-4": {
-            "$MODULE_NAMESPACE$\\": "$APP_FOLDER_NAME$",
-            "$MODULE_NAMESPACE$\\Database\\Factories\\": "database/factories/",
-            "$MODULE_NAMESPACE$\\Database\\Seeders\\": "database/seeders/"
+            "$MODULE_NAMESPACE$\\$STUDLY_NAME$\\": "$APP_FOLDER_NAME$",
+            "$MODULE_NAMESPACE$\\$STUDLY_NAME$\\Database\\Factories\\": "database/factories/",
+            "$MODULE_NAMESPACE$\\$STUDLY_NAME$\\Database\\Seeders\\": "database/seeders/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "$MODULE_NAMESPACE$\\$PROVIDER_NAMESPACE$"
+                "$MODULE_NAMESPACE$\\$STUDLY_NAME$\\Providers\\$STUDLY_NAME$ServiceProvider"
             ]
         }
     },
