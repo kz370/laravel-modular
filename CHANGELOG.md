@@ -15,7 +15,7 @@ All notable changes to `kz370/laravel-modular` will be documented in this file.
 - Backup functionality for module renaming
 - Dry-run mode for both make and rename commands
 - Integration with nwidart/laravel-modules
-- Full set of stubs for Modules, Filament resources, and Translations
+- Full set of stubs for Modules (including nwidart defaults), Filament resources, and Translations
 - Customizable stubs via `php artisan vendor:publish --tag=laravel-modular-stubs`
 - Service provider stub with Filament helper method
 
