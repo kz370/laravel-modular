@@ -1,0 +1,15 @@
+<?php
+
+return [
+    'navigation_group' => '$MODULE_NAME$',
+    
+    '$MODEL_NAME$' => '$MODEL_NAME$',
+    '$MODEL_PLURAL$' => '$MODEL_PLURAL$',
+    
+    'name' => 'Name',
+    'created_at' => 'Created At',
+    
+    'created' => '$MODEL_NAME$ created successfully.',
+    'updated' => '$MODEL_NAME$ updated successfully.',
+    'deleted' => '$MODEL_NAME$ deleted successfully.',
+];

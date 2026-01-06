@@ -1,0 +1,36 @@
+{
+    "name": "$VENDOR$/$LOWER_NAME$-module",
+    "type": "laravel-module",
+    "description": "A reusable Laravel module: $STUDLY_NAME$",
+    "keywords": [
+        "laravel",
+        "module",
+        "$LOWER_NAME$"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "$AUTHOR_NAME$",
+            "email": "$AUTHOR_EMAIL$"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "$MODULE_NAMESPACE$\\": "$APP_FOLDER_NAME$",
+            "$MODULE_NAMESPACE$\\Database\\Factories\\": "database/factories/",
+            "$MODULE_NAMESPACE$\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "$MODULE_NAMESPACE$\\$PROVIDER_NAMESPACE$"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

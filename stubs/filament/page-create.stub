@@ -1,0 +1,11 @@
+<?php
+
+namespace $NAMESPACE$;
+
+use $RESOURCE_CLASS$;
+use Filament\Resources\Pages\CreateRecord;
+
+class Create$MODEL_NAME$ extends CreateRecord
+{
+    protected static string $resource = $RESOURCE_NAME$::class;
+}

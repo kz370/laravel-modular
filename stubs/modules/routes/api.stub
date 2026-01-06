@@ -1,0 +1,10 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use Modules\$STUDLY_NAME$\Http\Controllers\$STUDLY_NAME$Controller;
+
+Route::middleware(['api'])->prefix('api/$KEBAB_NAME$')->name('api.$LOWER_NAME$.')->group(function () {
+    // Define your module API routes here
+    // Example:
+    // Route::apiResource('$PLURAL_LOWER_NAME$', $STUDLY_NAME$Controller::class);
+});

@@ -1,0 +1,23 @@
+<?php
+
+namespace $NAMESPACE$;
+
+use Filament\Forms\Components\Section;
+use Filament\Forms\Components\TextInput;
+
+class $MODEL_NAME$Form
+{
+    public static function schema(): array
+    {
+        return [
+            Section::make(__('$LOWER_NAME$::$LOWER_NAME$.$MODEL_NAME$ Details'))
+                ->schema([
+                    TextInput::make('name')
+                        ->label(__('$LOWER_NAME$::$LOWER_NAME$.name'))
+                        ->required()
+                        ->maxLength(255),
+                ])
+                ->columns(2),
+        ];
+    }
+}

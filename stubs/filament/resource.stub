@@ -1,0 +1,78 @@
+<?php
+
+namespace $NAMESPACE$;
+
+use $NAMESPACE$\Pages;
+$SCHEMA_IMPORT$$TABLE_IMPORT$use $MODEL_NAMESPACE$;
+use Filament\Forms\Form;
+use Filament\Resources\Resource;
+use Filament\Tables\Table;
+use Filament\Tables\Actions\DeleteAction;
+use Filament\Tables\Actions\DeleteBulkAction;
+use Filament\Tables\Actions\EditAction;
+use Filament\Tables\Actions\ViewAction;
+
+class $RESOURCE_NAME$ extends Resource
+{
+    protected static ?string $model = $MODEL_NAME$::class;
+
+    protected static ?string $navigationIcon = '$ICON$';
+
+    protected static ?string $navigationGroup = '$MODULE_NAME$';
+
+    protected static ?int $navigationSort = 1;
+
+    protected static ?string $slug = '$SLUG$';
+
+    public static function getNavigationLabel(): string
+    {
+        return __('$LOWER_NAME$::$LOWER_NAME$.$MODEL_PLURAL$');
+    }
+
+    public static function getModelLabel(): string
+    {
+        return __('$LOWER_NAME$::$LOWER_NAME$.$MODEL_NAME$');
+    }
+
+    public static function getPluralModelLabel(): string
+    {
+        return __('$LOWER_NAME$::$LOWER_NAME$.$MODEL_PLURAL$');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('$LOWER_NAME$::$LOWER_NAME$.navigation_group');
+    }
+
+    public static function form(Form $form): Form
+    {
+        $FORM_METHOD$
+    }
+
+    public static function table(Table $table): Table
+    {
+        $TABLE_METHOD$
+            ->actions([
+                ViewAction::make(),
+                EditAction::make(),
+                DeleteAction::make(),
+            ])
+            ->bulkActions([
+                DeleteBulkAction::make(),
+            ]);
+    }
+
+    public static function getRelations(): array
+    {
+        return [];
+    }
+
+    public static function getPages(): array
+    {
+        return [
+            'index' => Pages\List$MODEL_PLURAL$::route('/'),
+            'create' => Pages\Create$MODEL_NAME$::route('/create'),
+            'edit' => Pages\Edit$MODEL_NAME$::route('/{record}/edit'),
+        ];
+    }
+}

@@ -1,0 +1,10 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use Modules\$STUDLY_NAME$\Http\Controllers\$STUDLY_NAME$Controller;
+
+Route::middleware(['web', 'auth'])->prefix('$KEBAB_NAME$')->name('$LOWER_NAME$.')->group(function () {
+    // Define your module routes here
+    // Example:
+    // Route::get('/', [$STUDLY_NAME$Controller::class, 'index'])->name('index');
+});

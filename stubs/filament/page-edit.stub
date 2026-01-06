@@ -1,0 +1,19 @@
+<?php
+
+namespace $NAMESPACE$;
+
+use $RESOURCE_CLASS$;
+use Filament\Actions;
+use Filament\Resources\Pages\EditRecord;
+
+class Edit$MODEL_NAME$ extends EditRecord
+{
+    protected static string $resource = $RESOURCE_NAME$::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\DeleteAction::make(),
+        ];
+    }
+}

@@ -12,10 +12,12 @@ All notable changes to `kz370/laravel-modular` will be documented in this file.
 - Optional Filament v4 resource generation
 - Automatic pattern detection from existing codebase
 - Configurable module structure
-- Multi-locale translation file generation
 - Backup functionality for module renaming
 - Dry-run mode for both make and rename commands
 - Integration with nwidart/laravel-modules
+- Full set of stubs for Modules, Filament resources, and Translations
+- Customizable stubs via `php artisan vendor:publish --tag=laravel-modular-stubs`
+- Service provider stub with Filament helper method
 
 ### Features
 - Auto-detects Filament resource layout (nested/flat)
@@ -23,5 +25,4 @@ All notable changes to `kz370/laravel-modular` will be documented in this file.
 - Auto-detects available locales
 - Auto-detects model patterns (translatable, soft deletes)
 - Configurable directory structure
-- Custom directories support
 - Service provider with Filament helper method

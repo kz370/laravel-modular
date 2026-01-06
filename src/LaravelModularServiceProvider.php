@@ -54,7 +54,7 @@ class LaravelModularServiceProvider extends ServiceProvider
             ], 'laravel-modular-config');
 
             $this->publishes([
-                __DIR__ . '/Stubs' => base_path('stubs/laravel-modular'),
+                __DIR__ . '/../stubs' => base_path('stubs/laravel-modular'),
             ], 'laravel-modular-stubs');
         }
     }

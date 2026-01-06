@@ -1,0 +1,19 @@
+<?php
+
+namespace $NAMESPACE$;
+
+use $RESOURCE_CLASS$;
+use Filament\Actions;
+use Filament\Resources\Pages\ListRecords;
+
+class List$MODEL_PLURAL$ extends ListRecords
+{
+    protected static string $resource = $RESOURCE_NAME$::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\CreateAction::make(),
+        ];
+    }
+}

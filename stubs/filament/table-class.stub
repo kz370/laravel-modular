@@ -1,0 +1,29 @@
+<?php
+
+namespace $NAMESPACE$;
+
+use Filament\Tables\Columns\TextColumn;
+
+class $MODEL_NAME$Table
+{
+    public static function columns(): array
+    {
+        return [
+            TextColumn::make('name')
+                ->label(__('$LOWER_NAME$::$LOWER_NAME$.name'))
+                ->sortable()
+                ->searchable(),
+
+            TextColumn::make('created_at')
+                ->label(__('$LOWER_NAME$::$LOWER_NAME$.created_at'))
+                ->dateTime('M d, Y')
+                ->sortable()
+                ->toggleable(isToggledHiddenByDefault: true),
+        ];
+    }
+
+    public static function filters(): array
+    {
+        return [];
+    }
+}
