@@ -18,6 +18,7 @@ All notable changes to `kz370/laravel-modular` will be documented in this file.
 - Full set of stubs for Modules (including nwidart defaults), Filament resources, and Translations
 - Customizable stubs via `php artisan vendor:publish --tag=laravel-modular-stubs`
 - Service provider stub with Filament helper method
+- Bundled default configuration for nwidart/laravel-modules (eliminating need for project-level config)
 
 ### Features
 - Auto-detects Filament resource layout (nested/flat)

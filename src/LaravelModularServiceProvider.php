@@ -21,6 +21,11 @@ class LaravelModularServiceProvider extends ServiceProvider
             'laravel-modular'
         );
 
+        $this->mergeConfigFrom(
+            __DIR__ . '/../config/modules.php',
+            'modules'
+        );
+
         $this->app->singleton(ModuleAnalyzer::class, function ($app) {
             return new ModuleAnalyzer(
                 $app['files'],
